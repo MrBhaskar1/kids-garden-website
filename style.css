@@ -1778,3 +1778,249 @@ p, a, li, button {
     border-radius: 5px;
     margin-bottom: 12px;
 }
+
+/* =================================
+   KIDZ GARDEN - PREMIUM CONTACT PAGE
+================================= */
+
+.contact-page {
+    max-width: 1200px;
+    padding: 75px 5%;
+    background: linear-gradient(135deg, #f4faff, #ffffff, #fff9e9);
+}
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contact-heading h1 {
+    font-size: 44px;
+    color: #0752a0;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.contact-heading p {
+    color: #64748b;
+    font-size: 17px;
+    letter-spacing: 0.4px;
+}
+
+/* MAIN CONTAINER */
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 35px;
+    align-items: stretch;
+}
+
+/* CONTACT INFORMATION CARD */
+
+.contact-info,
+.contact-form {
+    padding: 38px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid #e5effa;
+    box-shadow: 0 12px 35px rgba(7, 82, 160, 0.09);
+    transition: 0.3s ease;
+}
+
+.contact-info:hover,
+.contact-form:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 40px rgba(7, 82, 160, 0.13);
+}
+
+/* CARD HEADINGS */
+
+.contact-info h2,
+.contact-form h2 {
+    color: #0752a0;
+    font-size: 27px;
+    margin-bottom: 30px;
+}
+
+/* CONTACT ITEMS */
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.contact-item span {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf4ff;
+    border-radius: 15px;
+    font-size: 23px;
+}
+
+.contact-item h3 {
+    color: #0752a0;
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.contact-item p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 25px;
+    margin-top: 12px;
+    background: linear-gradient(135deg, #25d366, #128c50);
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    box-shadow: 0 7px 18px rgba(37, 211, 102, 0.25);
+    transition: 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+    color: white;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(37, 211, 102, 0.35);
+}
+
+/* FORM */
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    color: #173d70;
+    font-size: 14px;
+    font-weight: 700;
+    margin: 14px 0 8px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #d9e5f1;
+    border-radius: 12px;
+    background: #f9fcff;
+    color: #173d70;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: #0752a0;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(7, 82, 160, 0.09);
+}
+
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* SUBMIT BUTTON */
+
+.contact-form button {
+    margin-top: 25px;
+    padding: 15px;
+    background: linear-gradient(135deg, #0752a0, #1684d5);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 7px 18px rgba(7, 82, 160, 0.20);
+    transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(7, 82, 160, 0.30);
+}
+
+/* FORM MESSAGE */
+
+#formMessage {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 768px) {
+
+    .contact-page {
+        padding: 45px 5%;
+    }
+
+    .contact-heading h1 {
+        font-size: 32px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .contact-heading h1 {
+        font-size: 28px;
+    }
+
+    .contact-heading p {
+        font-size: 14px;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 22px 18px;
+        border-radius: 18px;
+    }
+
+    .contact-info h2,
+    .contact-form h2 {
+        font-size: 23px;
+    }
+
+}
+.contact-link {
+    color: #64748b;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.contact-link:hover {
+    color: #0752a0;
+}
